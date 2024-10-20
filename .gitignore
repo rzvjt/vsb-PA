@@ -1,0 +1,21 @@
+# Build output
+build/
+.old/
+*.o
+*.out
+
+# Unpacked from data/PageRank.txt.xz by make
+data/PageRank.txt
+
+# Profiler / sanitizer dumps
+*.nsys-rep
+*.ncu-rep
+*.qdrep
+*.sqlite
+core.*
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
